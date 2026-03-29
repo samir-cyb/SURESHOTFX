@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The #1 Forex Signals Service for Consistent Trading - SureShotFX</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3>Our site uses cookies</h3>
+                <p>Cookies help us ensure our site works securely, make improvements, and enhance experience. Click 'Accept' to get the best experience. For more information, please visit <a href="#">Terms & Conditions</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn-deny" onclick="closeCookieBanner()">Deny</button>
+                <button class="btn-accept" onclick="closeCookieBanner()">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">SURE<span class="logo-accent">SHOT</span>FX</span>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Services <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="forex-vip-signals.html">Forex VIP Signals</a>
+                        <a href="#">Gold VIP Signals</a>
+                        <a href="#">Indices VIP Signals</a>
+                        <a href="combo.html">Combo Offer</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Products <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Trade Copier</a>
+                        <a href="algo.html">SureShotFX Algo</a>
+                        <a href="#">SureShotFX Guardian</a>
+                        <a href="#">Pip Calculator</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Learn <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Forex Course</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="#">News</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Proof <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="live-signals.html">Live Signals</a>
+                        <a href="#">Testimonials</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">News</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+            </div>
+            <a href="combo.html" class="btn-buy-now">Buy Now</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Flash Sale Banner -->
+    <div class="flash-sale-banner">
+        <div class="flash-sale-content">
+            <div class="flash-sale-left">
+                <i class="fas fa-fire"></i>
+                <span>Flash Sale <strong>66%</strong> off!</span>
+            </div>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <span id="hours">01</span>
+                </div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item">
+                    <span id="minutes">34</span>
+                </div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item">
+                    <span id="seconds">28</span>
+                </div>
+            </div>
+            <a href="#" class="claim-link">Claim Your Match</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Unlock a Lifetime of<br>
+                    Trading Growth and<br>
+                    <span class="highlight">Success</span>
+                </h1>
+                <p class="hero-description">
+                    Thousands of traders trust SureShotFX's unique forex signal services and software solutions to boost their trading profits across a multitude of countries and territories globally.
+                </p>
+                <div class="hero-buttons">
+                    <a href="forex-vip-signals.html" class="btn-primary">Get VIP Signals</a>
+                    <a href="#" class="btn-outline">Get Started. It's FREE</a>
+                    <span class="free-badge">* It's 100% FREE</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Orbit Container -->
+                <div class="orbit-container">
+                    <!-- Outer Orbit Ring -->
+                    <div class="orbit-ring outer">
+                        <div class="orbit-arrow arrow-1"></div>
+                        <div class="orbit-arrow arrow-2"></div>
+                        <div class="orbit-arrow arrow-3"></div>
+                        <div class="orbit-arrow arrow-4"></div>
+                    </div>
+                    
+                    <!-- Inner Orbit Ring -->
+                    <div class="orbit-ring inner">
+                        <div class="orbit-arrow arrow-1"></div>
+                        <div class="orbit-arrow arrow-2"></div>
+                        <div class="orbit-arrow arrow-3"></div>
+                        <div class="orbit-arrow arrow-4"></div>
+                    </div>
+                    
+                    <!-- Center Person -->
+                    <div class="hero-person">
+                        <div class="person-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&crop=face" alt="Trader" class="person-img">
+                            <div class="person-glow"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Cards -->
+                    <div class="floating-card card-forex">
+                        <div class="card-header">
+                            <span class="card-icon"><i class="fas fa-chart-line"></i></span>
+                            <span class="card-title">Forex Signal</span>
+                        </div>
+                        <p class="card-subtitle">Premium Currency Signals</p>
+                        <div class="card-value">3000+</div>
+                        <p class="card-unit">Pips Monthly</p>
+                    </div>
+                    
+                    <div class="floating-card card-gold">
+                        <div class="card-header">
+                            <span class="card-icon gold"><i class="fas fa-coins"></i></span>
+                            <span class="card-title">Gold Signal</span>
+                        </div>
+                        <p class="card-subtitle">Exclusive Gold Trades</p>
+                        <div class="card-value gold">3500+</div>
+                        <p class="card-unit">Pips Monthly</p>
+                    </div>
+                    
+                    <div class="floating-card card-indices">
+                        <div class="card-header">
+                            <span class="card-icon indices"><i class="fas fa-arrow-trend-up"></i></span>
+                            <span class="card-title">Indices Signal</span>
+                        </div>
+                        <p class="card-subtitle">Elite Indices Signals</p>
+                        <div class="card-value indices">4500+</div>
+                        <p class="card-unit">Pips Monthly</p>
+                    </div>
+                    
+                    <div class="floating-card card-copier">
+                        <div class="card-header">
+                            <span class="card-title">Signal Copier</span>
+                        </div>
+                        <div class="copier-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <p class="card-unit">Profit</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signal Results Section -->
+    <section class="signal-results">
+        <div class="container">
+            <div class="section-header">
+                <p class="members-text">Join <strong>50,000+</strong> Members Benefitting from Our Free Signals</p>
+                <a href="live-signals.html" class="view-results-link">Explore Our Latest Free Signal Results <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="signal-cards-horizontal">
+                <div class="signal-card-h">
+                    <div class="signal-pair">XAUUSD</div>
+                    <div class="signal-profit">Profit <span>189</span></div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details-h">
+                        <div class="detail-row"><span>Entry</span><span>4436.98</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">4428.3</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">4460.3</span></div>
+                    </div>
+                </div>
+                <div class="signal-card-h">
+                    <div class="signal-pair">NAS100</div>
+                    <div class="signal-profit">Profit <span>66</span></div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details-h">
+                        <div class="detail-row"><span>Entry</span><span>24125.6</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">24015.1</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">24425.1</span></div>
+                    </div>
+                </div>
+                <div class="signal-card-h">
+                    <div class="signal-pair">XAUUSD</div>
+                    <div class="signal-profit">Profit <span>47</span></div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details-h">
+                        <div class="detail-row"><span>Entry</span><span>4516</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">4508</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">4540</span></div>
+                    </div>
+                </div>
+                <div class="signal-card-h">
+                    <div class="signal-pair">GBPAUD</div>
+                    <div class="signal-profit">Profit <span>155</span></div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details-h">
+                        <div class="detail-row"><span>Entry</span><span>1.9249</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">1.9179</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">1.9429</span></div>
+                    </div>
+                </div>
+            </div>
+            <a href="live-signals.html" class="view-all-link">View latest signal results <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Performance Section -->
+    <section class="performance">
+        <div class="container">
+            <div class="performance-header">
+                <h2>Performance You Can Verify</h2>
+                <p>Our track record is monitored in real-time by third-party platforms—every trade, every outcome, every drawdown. You don't have to trust our word. You can verify the numbers yourself.</p>
+            </div>
+            <div class="performance-content">
+                <div class="chart-container">
+                    <div class="chart-tabs">
+                        <button class="chart-tab active">Forex</button>
+                        <button class="chart-tab">Gold</button>
+                        <button class="chart-tab">Indices</button>
+                    </div>
+                    <div class="chart-wrapper">
+                        <canvas id="performanceChart"></canvas>
+                    </div>
+                    <p class="chart-label">Trade distribution (last 90 days)</p>
+                </div>
+                <div class="stats-section">
+                    <!-- Circular Progress -->
+                    <div class="circular-progress-container">
+                        <div class="circular-progress">
+                            <svg viewBox="0 0 120 120">
+                                <circle class="progress-bg" cx="60" cy="60" r="50"/>
+                                <circle class="progress-bar" cx="60" cy="60" r="50"/>
+                            </svg>
+                            <div class="progress-text">
+                                <span class="progress-value">79.15%</span>
+                                <span class="progress-label">Win Rate</span>
+                            </div>
+                        </div>
+                        <p class="trade-dist-label">Trade distribution<br>(last 90 days)</p>
+                    </div>
+                    
+                    <!-- Stats Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-label">Win Rate</div>
+                            <div class="stat-value">79.15%</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Avg R / trade</div>
+                            <div class="stat-value">1.7</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Max DD</div>
+                            <div class="stat-value red">7.7%</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Best month</div>
+                            <div class="stat-value blue">35.12%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="disclaimer">Based on a model FX portfolio following every signal with 1% risk.</p>
+            
+            <!-- Testimonials Carousel -->
+            <div class="testimonials-carousel">
+                <div class="testimonial-box active">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">"Never trusted Gold signals before… until SSF. Game-changing accuracy."</p>
+                    <p class="testimonial-author">- David</p>
+                </div>
+                <div class="testimonial-box">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">"The combo pack changed everything. Forex steady, Gold explosive, Indices smooth."</p>
+                    <p class="testimonial-author">- Ayaan</p>
+                </div>
+                <div class="testimonial-box">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="testimonial-text">"US30 + NAS100 + DAX + S&P500 + USOIL — SSF gave structure."</p>
+                    <p class="testimonial-author">- Dimitri</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discover Success Section -->
+    <section class="discover-success">
+        <div class="container">
+            <div class="section-title">
+                <h2>Discover Success with <span class="highlight">SureShot FX</span></h2>
+                <p>Join us on your journey to smart, sustainable trading growth.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Transparency</h3>
+                    <p>At SureShot FX, we champion transparency, trust, and accuracy. We openly display our trade results, offering an insight into our successful Forex signal services.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Proof in Performance</h3>
+                    <p>We stand by our trade results. They're real, verifiable, and integral to showcasing our success. It's this honesty that solidifies our reputation as a trustworthy Forex signal provider.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Trading Analysis Simplified</h3>
+                    <p>We empower clients by simplifying complex trading strategies. Our detailed analysis provides a comprehensive understanding of Forex trading, boosting your confidence and profitability.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Learning Success Strategies</h3>
+                    <p>We guide clients through our complete trading plan. This knowledge-sharing approach allows you to learn and capitalize on profitable opportunities, leading to a surefire Forex trading strategy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Recognition Section -->
+    <section class="media-recognition">
+        <div class="container">
+            <h2>Recognized by the Leading Media Outlets</h2>
+            <div class="media-logos">
+                <div class="media-logo">
+                    <i class="fas fa-newspaper"></i>
+                    <span>AP News</span>
+                </div>
+                <div class="media-logo">
+                    <i class="fas fa-tv"></i>
+                    <span>Digital Journal</span>
+                </div>
+                <div class="media-logo">
+                    <i class="fas fa-globe"></i>
+                    <span>Business Insider</span>
+                </div>
+                <div class="media-logo">
+                    <i class="fas fa-chart-pie"></i>
+                    <span>Street Insider</span>
+                </div>
+                <div class="media-logo">
+                    <i class="fas fa-broadcast-tower"></i>
+                    <span>Benzinga</span>
+                </div>
+                <div class="media-logo">
+                    <i class="fas fa-apple-alt"></i>
+                    <span>Apple News</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header-center">
+                <h2>Get Started Now</h2>
+                <h3>Our Products and Solutions</h3>
+                <p>Boost your trading profits and streamline your financial operations with SureShotFX</p>
+            </div>
+            <div class="testimonial-video">
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <p>"They made no fake promises about their signals. I was always in profit ever since I joined them. Thank you SureshotFX. I suggest you can try for yourself and see it yourself."</p>
+                    <p class="video-author">- Marqees</p>
+                </div>
+            </div>
+            <div class="services-tabs">
+                <button class="service-tab active">Services</button>
+                <button class="service-tab">Products</button>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Forex Signals</h3>
+                    <p>Maximize your trading potential with expert-tailored Forex Signals, delivering real-time information for strategic decision-making.</p>
+                    <a href="forex-vip-signals.html" class="service-link">Explore Forex Signals <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon gold">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Gold Signals</h3>
+                    <p>Confidently trade gold with our precise Gold Signals, guiding you towards profitable market opportunities.</p>
+                    <a href="#" class="service-link">Explore Gold Signals <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon indices">
+                        <i class="fas fa-arrow-trend-up"></i>
+                    </div>
+                    <h3>Indices Signals</h3>
+                    <p>Gain a trading edge with our Indices Signals, providing expert insights into stock indices for informed, successful trades.</p>
+                    <a href="#" class="service-link">Explore Indices Signals <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon combo">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Combo Signals</h3>
+                    <p>Explore our Combo package, merging premier Forex, Gold and Indices Signals for unparalleled market coverage and opportunities.</p>
+                    <a href="combo.html" class="service-link">Explore Combo Packages <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forex Growth Blueprint Section -->
+    <section class="growth-blueprint">
+        <div class="container">
+            <div class="blueprint-header">
+                <h2>The Forex Growth Management Blueprint</h2>
+                <p>Discover our proven roadmap to boost your trading profits as you scale.</p>
+            </div>
+            <div class="blueprint-diagram">
+                <div class="blueprint-top">
+                    <div class="dollar-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                </div>
+                <div class="blueprint-connector"></div>
+                <div class="blueprint-branches">
+                    <div class="branch-line left"></div>
+                    <div class="branch-line right"></div>
+                </div>
+                <div class="blueprint-cards">
+                    <div class="blueprint-card join">
+                        <div class="card-header-bp">JOIN</div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Forex VIP Channel</li>
+                            <li><i class="fas fa-check"></i> Gold VIP Channel</li>
+                            <li><i class="fas fa-check"></i> Indices VIP Channel</li>
+                        </ul>
+                    </div>
+                    <div class="blueprint-card follow">
+                        <div class="card-header-bp">FOLLOW</div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Risk Management</li>
+                            <li><i class="fas fa-check"></i> Trade Guideline</li>
+                        </ul>
+                    </div>
+                    <div class="blueprint-card profit">
+                        <div class="card-header-bp">PROFIT</div>
+                        <div class="trophy-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Broker Partner Section -->
+    <section class="broker-partner">
+        <div class="container">
+            <div class="broker-content">
+                <div class="broker-text">
+                    <h2>Our Trusted Broker & Partner</h2>
+                    <p>Open eightcap account and deposit to unlock all VIP service</p>
+                    <a href="#" class="btn-primary">Unlock VIP for FREE</a>
+                </div>
+                <div class="broker-logo">
+                    <div class="broker-placeholder">
+                        <i class="fas fa-building"></i>
+                        <span>Eightcap</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Currency Pairs Section -->
+    <section class="currency-pairs">
+        <div class="container">
+            <h2>We Do All the Hard Work for You</h2>
+            <h3>29 Forex Pairs and Exclusive Gold Signals</h3>
+            <div class="pairs-grid">
+                <div class="pair-item">EUR/USD</div>
+                <div class="pair-item highlight">XAU/USD</div>
+                <div class="pair-item">EUR/GBP</div>
+                <div class="pair-item">AUD/CHF</div>
+                <div class="pair-item">CAD/JPY</div>
+                <div class="pair-item">EUR/AUD</div>
+                <div class="pair-item">AUD/CAD</div>
+                <div class="pair-item">GBP/NZD</div>
+                <div class="pair-item">GBP/CAD</div>
+            </div>
+            <p class="pairs-description">We provide specialized signals for 29 currency pairs in the Forex market, along with exclusive Gold signals. Our team offers not only precise recommendations but also expert advice on risk management, ensuring you trade with confidence and ease.</p>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-placeholder">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                    </div>
+                    <h3>Forex Signals: The Ultimate Guide to Successful Trading</h3>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-placeholder">
+                            <i class="fas fa-list-ol"></i>
+                        </div>
+                    </div>
+                    <h3>Top 10 Best Forex Signal Providers in 2026: Expert Guide</h3>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-placeholder">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <h3>Eightcap Review 2026: Complete Forex Broker Review</h3>
+                </div>
+            </div>
+            <a href="blog.html" class="btn-explore">Explore Blogs Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-header">
+                <h2>Global & Community Reach</h2>
+                <p>Our Impact in Numbers: Serving the Forex Community Globally.</p>
+            </div>
+            <div class="stats-grid-large">
+                <div class="stat-item">
+                    <div class="stat-number">150<span>+</span></div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">105,000<span>+</span></div>
+                    <div class="stat-label">Happy Traders</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">90<span>%</span></div>
+                    <div class="stat-label">Accuracy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">48,000<span>+</span></div>
+                    <div class="stat-label">Last Year's Pips</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">9,000<span>+</span></div>
+                    <div class="stat-label">Vip Members</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe To Our Newsletter</h2>
+                <p>(High impact news, Market trends, Trade insights, Pair forecasts and more.)</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="forex-vip-signals.html">Forex VIP Signals</a></li>
+                        <li><a href="#">Gold VIP Signals</a></li>
+                        <li><a href="#">Indices VIP Signals</a></li>
+                        <li><a href="combo.html">Combo Offer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">SureShotFX Trade Copier</a></li>
+                        <li><a href="algo.html">SureShotFX Algo</a></li>
+                        <li><a href="#">SureShotFX Guardian</a></li>
+                        <li><a href="#">Pip Calculator App</a></li>
+                        <li><a href="#">SureShotFX Raven</a></li>
+                        <li><a href="#">Pip Calculator</a></li>
+                        <li><a href="#">Lot Calculator</a></li>
+                        <li><a href="#">Currency Heatmap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="#">Sure Profit Trading Secret</a></li>
+                        <li><a href="#">Forex Course (Free)</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Authors</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Risk Disclosure</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms And Conditions</a></li>
+                        <li><a href="#">Scammer List</a></li>
+                        <li><a href="#">Affiliates</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-recognition">
+                    <span>Recognized By</span>
+                    <div class="recognition-logos">
+                        <i class="fas fa-certificate"></i>
+                        <i class="fas fa-award"></i>
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <span>Follow us on</span>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 SureShotFX</p>
+            </div>
+            <div class="footer-disclaimer">
+                <p><strong>Trading Disclaimer:</strong> Trading foreign exchange, commodities, indices, cryptocurrencies, CFDs, and other leveraged instruments involves a high level of risk and may result in total loss of capital. Past performance is not indicative of future results, and we make no guarantees of profits or performance. All trading decisions are made at your own risk, and you are solely responsible for any financial losses incurred.</p>
+                <p><strong>Software Disclaimer:</strong> The software and automation tools provided are intended solely for trade execution and management purposes. By purchasing or using these products, you confirm that you fully understand their functionality and the risks involved. SureShotFX does not provide financial advice, does not manage trading accounts, and does not control client funds.</p>
+                <p>All trading activity occurs exclusively within your own brokerage account under your full control. You are entirely responsible for configuration, risk management, execution, and all trading outcomes. Any financial loss, including total loss of capital, is solely your responsibility. SureShotFX accepts no liability under any circumstances.</p>
+                <p><strong>Jurisdictional Restrictions:</strong> Our services are not intended for distribution or use in jurisdictions where financial promotion or investment advice requires regulatory authorization, including the United Kingdom and any other restricted territories. Users are solely responsible for ensuring that accessing or using our services complies with the laws and regulations applicable in their jurisdiction. If you are located in a restricted jurisdiction, you must not access or use our services.</p>
+                <p><strong>Payments & Refunds:</strong> All payments are governed exclusively by our published Terms and Refund Policy. This is a virtual digital service that cannot be returned and is therefore non-refundable unless explicitly stated otherwise. By purchasing, you acknowledge and agree to the refund terms exactly as published, without exception.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-button" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+            <span class="chat-badge">1</span>
+        </div>
+        <div class="chat-popup" id="chatPopup">
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="chat-info">
+                    <h4>Aurora</h4>
+                    <p>Online</p>
+                </div>
+                <button class="chat-close" onclick="toggleChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message">
+                    <span class="wave">👋</span>
+                    <p>Hey Trader! Looking for something specific? I can help you right away.</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Crypto Modal -->
+    <div class="crypto-modal" id="cryptoModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeCryptoModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-badge">
+                <i class="fas fa-rocket"></i>
+                <span>Launching Soon</span>
+            </div>
+            <h2>SureShot Crypto Futures</h2>
+            <p class="modal-subtitle">Get the exclusive eBook free — limited time only</p>
+            <div class="ebook-card">
+                <div class="ebook-header">
+                    <h3>Exclusive Crypto eBook</h3>
+                    <span class="free-badge-modal">Free Today</span>
+                </div>
+                <ul class="ebook-features">
+                    <li><i class="fas fa-check"></i> Expert strategies</li>
+                    <li><i class="fas fa-check"></i> Market analysis</li>
+                    <li><i class="fas fa-check"></i> Future predictions</li>
+                </ul>
+            </div>
+            <form class="modal-form">
+                <label>Email address</label>
+                <input type="email" placeholder="Enter your email" required>
+                <label class="checkbox-label">
+                    <input type="checkbox">
+                    <span>Subscribe to our newsletter</span>
+                </label>
+                <button type="submit" class="btn-primary">
+                    <i class="fas fa-paper-plane"></i> Send me the PDF
+                </button>
+            </form>
+            <p class="modal-note">No spam. Unsubscribe anytime.</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

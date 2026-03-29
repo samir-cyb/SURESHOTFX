@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combo Package - SureShotFX</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="combo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3>Our site uses cookies</h3>
+                <p>Cookies help us ensure our site works securely, make improvements, and enhance experience. Click 'Accept' to get the best experience. For more information, please visit <a href="#">Terms & Conditions</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn-deny" onclick="closeCookieBanner()">Deny</button>
+                <button class="btn-accept" onclick="closeCookieBanner()">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">SURE<span class="logo-accent">SHOT</span>FX</span>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Services <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="forex-vip-signals.html">Forex VIP Signals</a>
+                        <a href="#">Gold VIP Signals</a>
+                        <a href="#">Indices VIP Signals</a>
+                        <a href="combo.html">Combo Offer</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Products <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Trade Copier</a>
+                        <a href="algo.html">SureShotFX Algo</a>
+                        <a href="#">SureShotFX Guardian</a>
+                        <a href="#">Pip Calculator</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Learn <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Forex Course</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="#">News</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Proof <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="live-signals.html">Live Signals</a>
+                        <a href="#">Testimonials</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">News</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+            </div>
+            <a href="combo.html" class="btn-buy-now">Buy Now</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Flash Sale Banner -->
+    <div class="flash-sale-banner">
+        <div class="flash-sale-content">
+            <div class="flash-sale-left">
+                <i class="fas fa-fire"></i>
+                <span>Flash Sale <strong>66%</strong> off!</span>
+            </div>
+            <div class="countdown">
+                <div class="countdown-item"><span id="hours">01</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="minutes">34</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="seconds">28</span></div>
+            </div>
+            <a href="#" class="claim-link">Claim Your Match</a>
+        </div>
+    </div>
+
+    <!-- Combo Hero Section -->
+    <section class="combo-hero">
+        <div class="container">
+            <div class="combo-header">
+                <span class="badge">Best Value</span>
+                <h1>Combo Package</h1>
+                <p>Get access to all our premium signal channels at the best price</p>
+            </div>
+            
+            <!-- Combo Cards -->
+            <div class="combo-cards">
+                <!-- Combo 1 -->
+                <div class="combo-card featured">
+                    <div class="combo-badge">MOST POPULAR</div>
+                    <div class="combo-title">Forex + Gold + Indices</div>
+                    <div class="combo-duration">Lifetime Access</div>
+                    <div class="combo-price">
+                        <span class="original">$599.99</span>
+                        <span class="current">$399.99</span>
+                    </div>
+                    <div class="savings">Save $200</div>
+                    <ul class="combo-features">
+                        <li><i class="fas fa-check"></i> Forex VIP Signals</li>
+                        <li><i class="fas fa-check"></i> Gold VIP Signals</li>
+                        <li><i class="fas fa-check"></i> Indices VIP Signals</li>
+                        <li><i class="fas fa-check"></i> 24/7 Trade Support</li>
+                        <li><i class="fas fa-check"></i> All Indicators</li>
+                        <li><i class="fas fa-check"></i> All eBooks</li>
+                        <li><i class="fas fa-check"></i> Early Access to Products</li>
+                    </ul>
+                    <a href="#" class="btn-join">Get Combo</a>
+                </div>
+                
+                <!-- Combo 2 -->
+                <div class="combo-card">
+                    <div class="combo-title">Forex + Gold</div>
+                    <div class="combo-duration">6 Months</div>
+                    <div class="combo-price">
+                        <span class="original">$299.99</span>
+                        <span class="current">$199.99</span>
+                    </div>
+                    <div class="savings">Save $100</div>
+                    <ul class="combo-features">
+                        <li><i class="fas fa-check"></i> Forex VIP Signals</li>
+                        <li><i class="fas fa-check"></i> Gold VIP Signals</li>
+                        <li><i class="fas fa-check"></i> 24/7 Trade Support</li>
+                        <li><i class="fas fa-check"></i> Premium Indicators</li>
+                        <li><i class="fas fa-check"></i> Trading eBooks</li>
+                    </ul>
+                    <a href="#" class="btn-join">Get Combo</a>
+                </div>
+                
+                <!-- Combo 3 -->
+                <div class="combo-card">
+                    <div class="combo-title">Gold + Indices</div>
+                    <div class="combo-duration">3 Months</div>
+                    <div class="combo-price">
+                        <span class="original">$199.99</span>
+                        <span class="current">$149.99</span>
+                    </div>
+                    <div class="savings">Save $50</div>
+                    <ul class="combo-features">
+                        <li><i class="fas fa-check"></i> Gold VIP Signals</li>
+                        <li><i class="fas fa-check"></i> Indices VIP Signals</li>
+                        <li><i class="fas fa-check"></i> Trade Support</li>
+                        <li><i class="fas fa-check"></i> Premium Analysis</li>
+                    </ul>
+                    <a href="#" class="btn-join">Get Combo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Combo Section -->
+    <section class="why-combo">
+        <div class="container">
+            <h2>Why Choose Our Combo Package?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Save Money</h3>
+                    <p>Get up to 40% discount compared to buying individual packages</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Full Coverage</h3>
+                    <p>Access all markets - Forex, Gold, and Indices in one package</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Premium Support</h3>
+                    <p>Get priority 24/7 support from our expert trading team</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Bonus Content</h3>
+                    <p>Receive all indicators, eBooks, and early access to new products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="comparison-section">
+        <div class="container">
+            <h2>Compare Our Packages</h2>
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Features</th>
+                            <th>Forex Only</th>
+                            <th>Gold Only</th>
+                            <th class="highlight">Combo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Forex Signals</td>
+                            <td><i class="fas fa-check green"></i></td>
+                            <td><i class="fas fa-times red"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Gold Signals</td>
+                            <td><i class="fas fa-times red"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Indices Signals</td>
+                            <td><i class="fas fa-times red"></i></td>
+                            <td><i class="fas fa-times red"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>24/7 Support</td>
+                            <td><i class="fas fa-check green"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>All Indicators</td>
+                            <td><i class="fas fa-minus yellow"></i></td>
+                            <td><i class="fas fa-minus yellow"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>All eBooks</td>
+                            <td><i class="fas fa-minus yellow"></i></td>
+                            <td><i class="fas fa-minus yellow"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Early Access</td>
+                            <td><i class="fas fa-times red"></i></td>
+                            <td><i class="fas fa-times red"></i></td>
+                            <td><i class="fas fa-check green"></i></td>
+                        </tr>
+                        <tr class="price-row">
+                            <td>Starting Price</td>
+                            <td>$59.99/mo</td>
+                            <td>$69.99/mo</td>
+                            <td class="highlight">$399.99 lifetime</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="forex-vip-signals.html">Forex VIP Signals</a></li>
+                        <li><a href="#">Gold VIP Signals</a></li>
+                        <li><a href="#">Indices VIP Signals</a></li>
+                        <li><a href="combo.html">Combo Offer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">SureShotFX Trade Copier</a></li>
+                        <li><a href="algo.html">SureShotFX Algo</a></li>
+                        <li><a href="#">SureShotFX Guardian</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="#">Forex Course (Free)</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 SureShotFX</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-button" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+            <span class="chat-badge">1</span>
+        </div>
+        <div class="chat-popup" id="chatPopup">
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="chat-info">
+                    <h4>Aurora</h4>
+                    <p>Online</p>
+                </div>
+                <button class="chat-close" onclick="toggleChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message">
+                    <span class="wave">👋</span>
+                    <p>Hey Trader! Looking for something specific? I can help you right away.</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

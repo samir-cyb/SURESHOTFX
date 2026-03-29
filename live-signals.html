@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Signals - SureShotFX</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="live-signals.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3>Our site uses cookies</h3>
+                <p>Cookies help us ensure our site works securely, make improvements, and enhance experience. Click 'Accept' to get the best experience. For more information, please visit <a href="#">Terms & Conditions</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn-deny" onclick="closeCookieBanner()">Deny</button>
+                <button class="btn-accept" onclick="closeCookieBanner()">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">SURE<span class="logo-accent">SHOT</span>FX</span>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Services <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="forex-vip-signals.html">Forex VIP Signals</a>
+                        <a href="#">Gold VIP Signals</a>
+                        <a href="#">Indices VIP Signals</a>
+                        <a href="combo.html">Combo Offer</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Products <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Trade Copier</a>
+                        <a href="algo.html">SureShotFX Algo</a>
+                        <a href="#">SureShotFX Guardian</a>
+                        <a href="#">Pip Calculator</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Learn <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Forex Course</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="#">News</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Proof <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="live-signals.html">Live Signals</a>
+                        <a href="#">Testimonials</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">News</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+            </div>
+            <a href="combo.html" class="btn-buy-now">Buy Now</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Flash Sale Banner -->
+    <div class="flash-sale-banner">
+        <div class="flash-sale-content">
+            <div class="flash-sale-left">
+                <i class="fas fa-fire"></i>
+                <span>Flash Sale <strong>66%</strong> off!</span>
+            </div>
+            <div class="countdown">
+                <div class="countdown-item"><span id="hours">01</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="minutes">34</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="seconds">28</span></div>
+            </div>
+            <a href="#" class="claim-link">Claim Your Match</a>
+        </div>
+    </div>
+
+    <!-- Live Signals Section -->
+    <section class="live-signals-page">
+        <div class="container">
+            <div class="signals-header">
+                <h1>Live Signals</h1>
+                <p>Real-time trading signals with verified results</p>
+            </div>
+            
+            <!-- Signal Cards Grid -->
+            <div class="signals-grid">
+                <!-- Signal Card 1 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">XAUUSD</div>
+                        <div class="signal-profit">Profit <span>189</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>4436.98</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">4428.3</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">4460.3</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 30, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 2 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">NAS100</div>
+                        <div class="signal-profit">Profit <span>66</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>24125.6</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">24015.1</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">24425.1</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 30, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 3 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">XAUUSD</div>
+                        <div class="signal-profit">Profit <span>47</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>4516</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">4508</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">4540</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 29, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 4 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">GBPAUD</div>
+                        <div class="signal-profit">Profit <span>155</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>1.9249</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">1.9179</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">1.9429</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 29, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 5 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">EURUSD</div>
+                        <div class="signal-profit">Profit <span>32</span></div>
+                    </div>
+                    <div class="signal-action sell">SELL</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>1.0892</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">1.0925</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">1.0830</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 28, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 6 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">USDJPY</div>
+                        <div class="signal-profit">Profit <span>78</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>148.25</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">147.80</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">149.20</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 28, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 7 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">GBPUSD</div>
+                        <div class="signal-profit">Profit <span>45</span></div>
+                    </div>
+                    <div class="signal-action sell">SELL</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>1.2745</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">1.2780</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">1.2680</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 27, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 8 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">AUDUSD</div>
+                        <div class="signal-profit">Profit <span>52</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>0.6545</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">0.6510</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">0.6600</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 27, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 9 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">US30</div>
+                        <div class="signal-profit">Profit <span>125</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>42150</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">42000</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">42400</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 26, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 10 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">EURGBP</div>
+                        <div class="signal-profit">Profit <span>28</span></div>
+                    </div>
+                    <div class="signal-action sell">SELL</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>0.8545</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">0.8575</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">0.8490</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 26, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 11 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">NZDUSD</div>
+                        <div class="signal-profit">Profit <span>38</span></div>
+                    </div>
+                    <div class="signal-action buy">BUY</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>0.5985</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">0.5955</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">0.6030</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 25, 2026</span>
+                    </div>
+                </div>
+                
+                <!-- Signal Card 12 -->
+                <div class="signal-card-full">
+                    <div class="signal-card-header">
+                        <div class="signal-pair">XAUUSD</div>
+                        <div class="signal-profit">Profit <span>95</span></div>
+                    </div>
+                    <div class="signal-action sell">SELL</div>
+                    <div class="signal-details">
+                        <div class="detail-row"><span>Entry</span><span>4525.50</span></div>
+                        <div class="detail-row"><span>SL</span><span class="sl">4540.00</span></div>
+                        <div class="detail-row"><span>TP</span><span class="tp">4495.00</span></div>
+                    </div>
+                    <div class="signal-footer">
+                        <span class="signal-status hit">TP HIT</span>
+                        <span class="signal-date">Mar 25, 2026</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Load More -->
+            <div class="load-more">
+                <button class="btn-outline">Load More Signals</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Summary -->
+    <section class="signals-stats">
+        <div class="container">
+            <div class="stats-row">
+                <div class="stat-box">
+                    <div class="stat-number">89.5%</div>
+                    <div class="stat-label">Win Rate</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">12,450</div>
+                    <div class="stat-label">Total Pips This Month</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">3,247</div>
+                    <div class="stat-label">Signals Sent</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="forex-vip-signals.html">Forex VIP Signals</a></li>
+                        <li><a href="#">Gold VIP Signals</a></li>
+                        <li><a href="#">Indices VIP Signals</a></li>
+                        <li><a href="combo.html">Combo Offer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">SureShotFX Trade Copier</a></li>
+                        <li><a href="algo.html">SureShotFX Algo</a></li>
+                        <li><a href="#">SureShotFX Guardian</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="#">Forex Course (Free)</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 SureShotFX</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-button" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+            <span class="chat-badge">1</span>
+        </div>
+        <div class="chat-popup" id="chatPopup">
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="chat-info">
+                    <h4>Aurora</h4>
+                    <p>Online</p>
+                </div>
+                <button class="chat-close" onclick="toggleChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message">
+                    <span class="wave">👋</span>
+                    <p>Hey Trader! Looking for something specific? I can help you right away.</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

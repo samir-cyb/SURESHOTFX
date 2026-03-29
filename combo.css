@@ -1,0 +1,316 @@
+/* ========================================
+   Combo Page Styles
+   ======================================== */
+
+.combo-hero {
+    padding: 180px 0 80px;
+    background: var(--bg-dark);
+}
+
+.combo-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.combo-header .badge {
+    display: inline-block;
+    padding: 8px 20px;
+    background: rgba(0, 208, 132, 0.1);
+    border: 1px solid var(--primary-color);
+    border-radius: 20px;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.combo-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.combo-header p {
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+/* Combo Cards */
+.combo-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.combo-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    padding: 30px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.combo-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-5px);
+}
+
+.combo-card.featured {
+    border-color: var(--primary-color);
+    background: linear-gradient(180deg, rgba(0, 208, 132, 0.05) 0%, var(--bg-card) 100%);
+}
+
+.combo-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 6px 16px;
+    background: var(--primary-color);
+    color: #000;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.combo-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.combo-duration {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.combo-price {
+    margin-bottom: 10px;
+}
+
+.combo-price .original {
+    font-size: 16px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.combo-price .current {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.savings {
+    display: inline-block;
+    padding: 4px 12px;
+    background: rgba(0, 208, 132, 0.1);
+    border-radius: 20px;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.combo-features {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.combo-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.combo-features li i {
+    color: var(--primary-color);
+    font-size: 12px;
+}
+
+.btn-join {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: var(--primary-color);
+    color: #000;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-join:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* Why Combo Section */
+.why-combo {
+    padding: 80px 0;
+    background: linear-gradient(180deg, var(--bg-dark) 0%, #050505 100%);
+}
+
+.why-combo h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.benefit-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-5px);
+}
+
+.benefit-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(0, 208, 132, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.benefit-icon i {
+    font-size: 24px;
+    color: var(--primary-color);
+}
+
+.benefit-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Comparison Section */
+.comparison-section {
+    padding: 80px 0;
+    background: var(--bg-dark);
+}
+
+.comparison-section h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.comparison-table-wrapper {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.comparison-table th {
+    background: rgba(0, 208, 132, 0.05);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.comparison-table th:first-child {
+    text-align: left;
+}
+
+.comparison-table td:first-child {
+    text-align: left;
+    font-weight: 500;
+}
+
+.comparison-table .highlight {
+    background: rgba(0, 208, 132, 0.1);
+    color: var(--primary-color);
+}
+
+.comparison-table .green {
+    color: var(--primary-color);
+}
+
+.comparison-table .red {
+    color: #ff4444;
+}
+
+.comparison-table .yellow {
+    color: #ffc107;
+}
+
+.price-row td {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .combo-cards {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+    
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .combo-header h1 {
+        font-size: 32px;
+    }
+    
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .comparison-table th,
+    .comparison-table td {
+        padding: 12px;
+        font-size: 12px;
+    }
+}

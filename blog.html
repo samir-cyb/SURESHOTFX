@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - SureShotFX</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blog.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3>Our site uses cookies</h3>
+                <p>Cookies help us ensure our site works securely, make improvements, and enhance experience. Click 'Accept' to get the best experience. For more information, please visit <a href="#">Terms & Conditions</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn-deny" onclick="closeCookieBanner()">Deny</button>
+                <button class="btn-accept" onclick="closeCookieBanner()">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">SURE<span class="logo-accent">SHOT</span>FX</span>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Services <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="forex-vip-signals.html">Forex VIP Signals</a>
+                        <a href="#">Gold VIP Signals</a>
+                        <a href="#">Indices VIP Signals</a>
+                        <a href="combo.html">Combo Offer</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Products <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Trade Copier</a>
+                        <a href="algo.html">SureShotFX Algo</a>
+                        <a href="#">SureShotFX Guardian</a>
+                        <a href="#">Pip Calculator</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Learn <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Forex Course</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="#">News</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Proof <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="live-signals.html">Live Signals</a>
+                        <a href="#">Testimonials</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">News</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+            </div>
+            <a href="combo.html" class="btn-buy-now">Buy Now</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Flash Sale Banner -->
+    <div class="flash-sale-banner">
+        <div class="flash-sale-content">
+            <div class="flash-sale-left">
+                <i class="fas fa-fire"></i>
+                <span>Flash Sale <strong>66%</strong> off!</span>
+            </div>
+            <div class="countdown">
+                <div class="countdown-item"><span id="hours">01</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="minutes">34</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="seconds">28</span></div>
+            </div>
+            <a href="#" class="claim-link">Claim Your Match</a>
+        </div>
+    </div>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>SureShotFX Blog</h1>
+            <p>Latest insights, strategies, and updates from the world of Forex trading</p>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="blog-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="category-tab active">All</button>
+                <button class="category-tab">Forex</button>
+                <button class="category-tab">Gold</button>
+                <button class="category-tab">Trading Tips</button>
+                <button class="category-tab">Market Analysis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="blog-grid-section">
+        <div class="container">
+            <div class="blog-grid-large">
+                <!-- Featured Blog Post -->
+                <div class="blog-card-large featured">
+                    <div class="blog-image-large">
+                        <div class="blog-placeholder-large">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Forex</span>
+                        <h2>Forex Signals: The Ultimate Guide to Successful Trading</h2>
+                        <p>Discover everything you need to know about Forex signals, how they work, and how to use them effectively to maximize your trading profits.</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Mar 28, 2026</span>
+                            <span><i class="fas fa-clock"></i> 8 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 2 -->
+                <div class="blog-card-large">
+                    <div class="blog-image-large">
+                        <div class="blog-placeholder-large">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Trading Tips</span>
+                        <h2>Top 10 Best Forex Signal Providers in 2026: Expert Guide</h2>
+                        <p>We review and rank the top Forex signal providers based on accuracy, transparency, and user satisfaction.</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Mar 25, 2026</span>
+                            <span><i class="fas fa-clock"></i> 12 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 3 -->
+                <div class="blog-card-large">
+                    <div class="blog-image-large">
+                        <div class="blog-placeholder-large">
+                            <i class="fas fa-building"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Forex</span>
+                        <h2>Eightcap Review 2026: Complete Forex Broker Review</h2>
+                        <p>An in-depth analysis of Eightcap broker, covering spreads, platforms, regulations, and trading conditions.</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Mar 22, 2026</span>
+                            <span><i class="fas fa-clock"></i> 10 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 4 -->
+                <div class="blog-card-large">
+                    <div class="blog-image-large">
+                        <div class="blog-placeholder-large">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Gold</span>
+                        <h2>Gold Trading Strategies for 2026: Expert Tips</h2>
+                        <p>Learn the most effective gold trading strategies used by professional traders to profit from XAU/USD movements.</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Mar 20, 2026</span>
+                            <span><i class="fas fa-clock"></i> 7 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 5 -->
+                <div class="blog-card-large">
+                    <div class="blog-image-large">
+                        <div class="blog-placeholder-large">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Market Analysis</span>
+                        <h2>Understanding Market Sentiment in Forex Trading</h2>
+                        <p>Learn how to read and interpret market sentiment to make better trading decisions and improve your win rate.</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Mar 18, 2026</span>
+                            <span><i class="fas fa-clock"></i> 6 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 6 -->
+                <div class="blog-card-large">
+                    <div class="blog-image-large">
+                        <div class="blog-placeholder-large">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Trading Tips</span>
+                        <h2>Risk Management: The Key to Long-Term Trading Success</h2>
+                        <p>Master the art of risk management with proven strategies that will protect your capital and maximize profits.</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Mar 15, 2026</span>
+                            <span><i class="fas fa-clock"></i> 9 min read</span>
+                        </div>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe To Our Newsletter</h2>
+                <p>Get the latest trading insights, market analysis, and exclusive offers delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="forex-vip-signals.html">Forex VIP Signals</a></li>
+                        <li><a href="#">Gold VIP Signals</a></li>
+                        <li><a href="#">Indices VIP Signals</a></li>
+                        <li><a href="combo.html">Combo Offer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">SureShotFX Trade Copier</a></li>
+                        <li><a href="algo.html">SureShotFX Algo</a></li>
+                        <li><a href="#">SureShotFX Guardian</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="#">Forex Course (Free)</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 SureShotFX</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-button" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+            <span class="chat-badge">1</span>
+        </div>
+        <div class="chat-popup" id="chatPopup">
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="chat-info">
+                    <h4>Aurora</h4>
+                    <p>Online</p>
+                </div>
+                <button class="chat-close" onclick="toggleChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message">
+                    <span class="wave">👋</span>
+                    <p>Hey Trader! Looking for something specific? I can help you right away.</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

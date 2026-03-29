@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forex VIP Signals - SureShotFX</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pricing.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3>Our site uses cookies</h3>
+                <p>Cookies help us ensure our site works securely, make improvements, and enhance experience. Click 'Accept' to get the best experience. For more information, please visit <a href="#">Terms & Conditions</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn-deny" onclick="closeCookieBanner()">Deny</button>
+                <button class="btn-accept" onclick="closeCookieBanner()">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">SURE<span class="logo-accent">SHOT</span>FX</span>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Services <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="forex-vip-signals.html">Forex VIP Signals</a>
+                        <a href="#">Gold VIP Signals</a>
+                        <a href="#">Indices VIP Signals</a>
+                        <a href="combo.html">Combo Offer</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Products <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Trade Copier</a>
+                        <a href="algo.html">SureShotFX Algo</a>
+                        <a href="#">SureShotFX Guardian</a>
+                        <a href="#">Pip Calculator</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Learn <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="#">Forex Course</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="#">News</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <button class="nav-link">Proof <i class="fas fa-chevron-down"></i></button>
+                    <div class="dropdown-menu">
+                        <a href="live-signals.html">Live Signals</a>
+                        <a href="#">Testimonials</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">News</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+            </div>
+            <a href="combo.html" class="btn-buy-now">Buy Now</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Flash Sale Banner -->
+    <div class="flash-sale-banner">
+        <div class="flash-sale-content">
+            <div class="flash-sale-left">
+                <i class="fas fa-fire"></i>
+                <span>Flash Sale <strong>66%</strong> off!</span>
+            </div>
+            <div class="countdown">
+                <div class="countdown-item"><span id="hours">01</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="minutes">34</span></div>
+                <span class="countdown-separator">:</span>
+                <div class="countdown-item"><span id="seconds">28</span></div>
+            </div>
+            <a href="#" class="claim-link">Claim Your Match</a>
+        </div>
+    </div>
+
+    <!-- Pricing Section -->
+    <section class="pricing-page">
+        <div class="container">
+            <div class="pricing-header">
+                <span class="badge">Best Pricing</span>
+                <h1>Forex VIP Signals</h1>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Advance Plan -->
+                <div class="pricing-card featured">
+                    <div class="plan-badge">HIGH IMPACT</div>
+                    <div class="plan-header">
+                        <h3>Advance</h3>
+                        <span class="plan-duration">(Lifetime)</span>
+                    </div>
+                    <div class="plan-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="savings-badge">SAVE $999+</div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Daily 2-8 Signals</li>
+                        <li><i class="fas fa-check"></i> Complete Trading Guidance</li>
+                        <li><i class="fas fa-check"></i> 24/7 Human Trade Support</li>
+                        <li><i class="fas fa-check"></i> Early Access to Upcoming Products & Services</li>
+                        <li><i class="fas fa-check"></i> Premium Analysis</li>
+                        <li><i class="fas fa-check"></i> 3 eBooks</li>
+                        <li><i class="fas fa-check"></i> 3 Indicators</li>
+                    </ul>
+                    <div class="plan-price">
+                        <span class="original-price">$229.99</span>
+                        <span class="current-price">$164.99</span>
+                        <span class="price-period">/ Lifetime</span>
+                    </div>
+                    <div class="total-price">Total: $164.99</div>
+                    <a href="#" class="btn-join">Join Now</a>
+                    <div class="coupon">Coupon: <span>FX164</span></div>
+                </div>
+                
+                <!-- Pro Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Pro</h3>
+                        <span class="plan-duration">(6 Months)</span>
+                    </div>
+                    <div class="plan-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="savings-badge">SAVE $240</div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Daily 2-8 Signals</li>
+                        <li><i class="fas fa-check"></i> Complete Trading Guidance</li>
+                        <li><i class="fas fa-check"></i> 24/7 Human Trade Support</li>
+                        <li><i class="fas fa-check"></i> 1 eBook</li>
+                        <li><i class="fas fa-check"></i> Premium Analysis</li>
+                        <li><i class="fas fa-check"></i> 3 Indicators</li>
+                    </ul>
+                    <div class="plan-price">
+                        <span class="original-price">$119.99</span>
+                        <span class="current-price">$18.33</span>
+                        <span class="price-period">/ Month</span>
+                    </div>
+                    <div class="total-price">Total: $109.99</div>
+                    <a href="#" class="btn-join">Join Now</a>
+                    <div class="coupon">Coupon: <span>FX109</span></div>
+                </div>
+                
+                <!-- Rise Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Rise</h3>
+                        <span class="plan-duration">(1 month)</span>
+                    </div>
+                    <div class="plan-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Daily 2-8 Signals</li>
+                        <li><i class="fas fa-check"></i> Complete Trading Guidance</li>
+                        <li><i class="fas fa-check"></i> 24/7 Trade Support</li>
+                        <li><i class="fas fa-check"></i> Premium Analysis</li>
+                        <li><i class="fas fa-check"></i> 3 eBooks</li>
+                        <li><i class="fas fa-check"></i> 3 Indicators</li>
+                    </ul>
+                    <div class="plan-price">
+                        <span class="current-price">$59.99</span>
+                        <span class="price-period">/ Month</span>
+                    </div>
+                    <div class="total-price">Total: $59.99</div>
+                    <a href="#" class="btn-join">Join Now</a>
+                </div>
+            </div>
+            
+            <p class="payment-note">***If you do not find your payment method here kindly contact <a href="#">@SSF_Support</a></p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="pricing-testimonials">
+        <div class="container">
+            <h2>What Traders <span>LOVE</span> About Us</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card-p">
+                    <p>"Good consistency overall"</p>
+                    <span class="rating">Fantastic</span>
+                </div>
+                <div class="testimonial-card-p">
+                    <p>"I am confident in recommending Sureshot FX VIP"</p>
+                </div>
+                <div class="testimonial-card-p">
+                    <p>"No unrealistic promises"</p>
+                </div>
+                <div class="testimonial-card-p">
+                    <p>"Works well if you respect risk"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="forex-vip-signals.html">Forex VIP Signals</a></li>
+                        <li><a href="#">Gold VIP Signals</a></li>
+                        <li><a href="#">Indices VIP Signals</a></li>
+                        <li><a href="combo.html">Combo Offer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">SureShotFX Trade Copier</a></li>
+                        <li><a href="algo.html">SureShotFX Algo</a></li>
+                        <li><a href="#">SureShotFX Guardian</a></li>
+                        <li><a href="#">Pip Calculator App</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="#">Forex Course (Free)</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms And Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 SureShotFX</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-button" onclick="toggleChat()">
+            <i class="fas fa-comment-dots"></i>
+            <span class="chat-badge">1</span>
+        </div>
+        <div class="chat-popup" id="chatPopup">
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="chat-info">
+                    <h4>Aurora</h4>
+                    <p>Online</p>
+                </div>
+                <button class="chat-close" onclick="toggleChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message">
+                    <span class="wave">👋</span>
+                    <p>Hey Trader! Looking for something specific? I can help you right away.</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

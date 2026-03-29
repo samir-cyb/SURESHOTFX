@@ -1,0 +1,275 @@
+/* ========================================
+   Pricing Page Styles
+   ======================================== */
+
+.pricing-page {
+    padding: 180px 0 80px;
+    background: var(--bg-dark);
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 20px;
+    background: rgba(0, 208, 132, 0.1);
+    border: 1px solid var(--primary-color);
+    border-radius: 20px;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.pricing-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.pricing-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 24px;
+    padding: 30px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-5px);
+}
+
+.pricing-card.featured {
+    border-color: var(--primary-color);
+    background: linear-gradient(180deg, rgba(0, 208, 132, 0.05) 0%, var(--bg-card) 100%);
+}
+
+.plan-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 6px 16px;
+    background: var(--primary-color);
+    color: #000;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.plan-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.plan-header h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.plan-duration {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.plan-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(0, 208, 132, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.plan-icon i {
+    font-size: 24px;
+    color: var(--primary-color);
+}
+
+.savings-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background: rgba(0, 208, 132, 0.1);
+    border-radius: 20px;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.plan-features {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.plan-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.plan-features li i {
+    color: var(--primary-color);
+    font-size: 12px;
+}
+
+.plan-price {
+    margin-bottom: 8px;
+}
+
+.original-price {
+    font-size: 16px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.current-price {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.price-period {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.total-price {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.btn-join {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: var(--primary-color);
+    color: #000;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+}
+
+.btn-join:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.coupon {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.coupon span {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.payment-note {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 40px;
+}
+
+.payment-note a {
+    color: var(--primary-color);
+}
+
+/* Testimonials */
+.pricing-testimonials {
+    padding: 80px 0;
+    background: linear-gradient(180deg, var(--bg-dark) 0%, #050505 100%);
+}
+
+.pricing-testimonials h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.pricing-testimonials h2 span {
+    color: var(--primary-color);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.testimonial-card-p {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.testimonial-card-p:hover {
+    border-color: var(--primary-color);
+}
+
+.testimonial-card-p p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+.testimonial-card-p .rating {
+    display: block;
+    margin-top: 15px;
+    font-size: 12px;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+    
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-header h1 {
+        font-size: 32px;
+    }
+    
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
